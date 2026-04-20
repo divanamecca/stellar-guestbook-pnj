@@ -61,14 +61,12 @@ This project was built as a submission for the **Build on Stellar Workshop** by 
 
 ## Screenshots
 
-### Testnet Deployment
-![Testnet deployment screenshot](./screenshots/deploy.png)
-
 ### Invoke — Add Message
-![Add message screenshot](./screenshots/add_message.png)
+<img width="1498" height="360" alt="image" src="https://github.com/user-attachments/assets/ed40ce9f-de6e-47bf-be4f-d706cf82500f" />
+
 
 ### Invoke — Get Messages
-![Get messages screenshot](./screenshots/get_messages.png)
+<img width="1316" height="125" alt="image" src="https://github.com/user-attachments/assets/4dbedd63-91a7-4168-84e5-a7b82db809c9" />
 
 ---
 
